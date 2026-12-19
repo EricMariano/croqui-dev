@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Croqui. Planejador de home office</title>
+<meta name="claude:search" content="Planejador de home office em 3D. A pessoa informa as medidas do cômodo, posiciona porta, janela e móveis por toque, troca acabamentos de madeira, tecido e metal e alterna entre planta e perspectiva. Avisa quando algo não cabe, compara duas alternativas e gera um resumo com planta, lista e custo. Fundo argila de dia e azul de projeto na planta. Também: simulador de ambientes, room planner.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="description" content="Monte seu home office em 3D, com medidas reais, antes de comprar os móveis.">
+<meta name="theme-color" content="#27489c">
+<link rel="icon" href="/croqui.ico" sizes="16x16 24x24 32x32 48x48 64x64 128x128 256x256">
+<link rel="icon" href="/croqui.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/croqui-180.png" sizes="180x180">
+<style>html,body{margin:0;height:100%;background:#27489c}#boot{position:fixed;inset:0;display:grid;place-content:center;padding:32px;color:#fff;font:500 17px/1.5 system-ui,sans-serif;text-align:center}</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="app"></div>
+<div id="boot">Desenhando o ambiente…</div>
+<script>
+addEventListener('error', function (e) {
+  var b = document.getElementById('boot')
+  if (b) b.textContent = 'Não consegui abrir o ambiente. Recarregue a página ou atualize o navegador.' + (e.message ? ' (' + e.message + ')' : '')
+})
+</script>
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>

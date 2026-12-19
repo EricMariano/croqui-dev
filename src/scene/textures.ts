@@ -1,0 +1,7 @@
+export { canvasOf } from './textures/noise'
+export { woodBump, woodMap } from './textures/wood'
+export { brushed, plasterBump, weaveBump, weaveMap } from './textures/surfaces'
+export { FLOOR_ROUGH, FLOOR_TILE, floorMap } from './textures/floors'
+export { rugMap, shagBump, sisalMap, corkMap, type RugStyle } from './textures/rugs'
+export { artMap } from './textures/art'
+export { leafMap, pegHoles, screenMap } from './textures/details'

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Croqui.</title>
+  <rect width="128" height="128" rx="26" fill="#fff5e4"/>
+  <path fill="#1238ac" d="M12 38 64 12V32L32 48V80L64 64 116 90 64 116
+    55 111.5 74 102V93L46 107 37 102.5 56 93V84L28 98 12 90Z
+    M76 46 116 66V80L76 60Z"/>
+  <circle cx="92" cy="28" r="18" fill="#fa481c"/>
+</svg>
